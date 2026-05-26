@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hi, I’m Ridha Fathima
 
-<!--
-**ridhafathima00/ridhafathima00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE · KMCT IETM . 2Yr
 
-Here are some ideas to get you started:
+I’m a Computer Science student learning how to turn ideas into real, working software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Right now, I’m focused on building strong programming fundamentals and getting comfortable with real-world development tools — one step at a time, one commit a day. 🟩
+
+---
+
+## 🌱 What I’m learning
+
+- 🐍 Python (from basics → real problem solving)
+- 🔁 Git & GitHub (version control, collaboration, clean workflows)
+- 🧠 How real-world software is planned, built, and shipped
+
+---
+
+## 🛠️ Tools I use
+
+Python · VS Code · Git · GitHub · Linux (exploring)
+
+---
+
+## 🚀 What I’m building
+
+Small projects, daily practice, and consistent improvement — because progress beats perfection.
+
+---
+
+## 📫 Let’s connect
+
+- 💼 LinkedIn: [your LinkedIn URL]  
+
+
+---
+
+*Currently in build mode. Check back in a few weeks — things will look very different.* ⚡
