@@ -30,7 +30,7 @@ Small projects, daily practice, and consistent improvement — because progress 
 
 ## 📫 Let’s connect
 
-- 💼 LinkedIn: [your LinkedIn URL]  
+- 💼 LinkedIn: https://www.linkedin.com/in/ridha-fathima-a661b5412/
 
 
 ---
