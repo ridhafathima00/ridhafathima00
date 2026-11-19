@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Ridha Fathima
 
-🎓 BTech CSE · KMCT IETM . 2Yr
+🎓 BTech CSE · KMCT IETM . 3Yr
 
 I’m a Computer Science student learning how to turn ideas into real, working software.
 
